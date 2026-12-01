@@ -57,7 +57,8 @@ export default function LoginForm() {
   }
 
   return (
-    <form noValidate onSubmit={handleSubmit} className={styles["login-form"]}>
+    // method="post": a submit before hydration must never put the password in the URL.
+    <form method="post" noValidate onSubmit={handleSubmit} className={styles["login-form"]}>
       <Input
         label="Email"
         type="email"
