@@ -1,0 +1,41 @@
+.login-page {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-12) var(--space-4) var(--space-8);
+}
+
+.login-page-main {
+  width: 100%;
+  max-width: 21rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.login-page-logo {
+  width: min(17rem, 60vw);
+  max-width: 100%;
+  height: auto;
+  align-self: center;
+}
+
+/* Visually hidden: the page has no visible heading in Figma, but screen readers need one. */
+.login-page-title {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.login-page-footer {
+  margin-top: auto;
+  padding-top: var(--space-8);
+  text-align: center;
+}
