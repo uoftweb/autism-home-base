@@ -1,0 +1,79 @@
+.attendance-toggle {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.attendance-toggle-legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.attendance-toggle-option {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--tap-target);
+  min-width: var(--tap-target);
+  padding: var(--space-2) var(--space-4);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.attendance-toggle-option:hover {
+  border-color: var(--color-secondary);
+}
+
+/* The radio is visually hidden but stays focusable; focus shows on the label. */
+.attendance-toggle-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  opacity: 0;
+}
+
+.attendance-toggle-option:has(.attendance-toggle-input:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.attendance-toggle-option:has(.attendance-toggle-input:checked) {
+  font-weight: 700;
+}
+
+.attendance-toggle-present:has(.attendance-toggle-input:checked) {
+  background: color-mix(in srgb, var(--color-success) 55%, var(--color-secondary));
+  border-color: transparent;
+  color: var(--color-surface);
+}
+
+.attendance-toggle-absent:has(.attendance-toggle-input:checked) {
+  background: var(--color-error);
+  border-color: var(--color-error);
+  color: var(--color-surface);
+}
+
+.attendance-toggle-late:has(.attendance-toggle-input:checked) {
+  background: var(--color-secondary);
+  border-color: var(--color-secondary);
+  color: var(--color-surface);
+}
+
+.attendance-toggle-icon {
+  line-height: 1;
+}

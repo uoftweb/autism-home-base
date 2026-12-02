@@ -1,0 +1,57 @@
+/* Muted Figma greens are mixed from tokens so no colour is hard-coded. */
+.attendance-page {
+  min-height: 100vh;
+  background: var(--color-border);
+}
+
+.attendance-page-header {
+  padding: var(--space-4);
+  background: color-mix(in srgb, var(--color-success) 55%, var(--color-secondary));
+  color: var(--color-surface);
+  text-align: center;
+}
+
+.attendance-page-header h1 {
+  margin: 0;
+  font-size: var(--text-h2);
+}
+
+.attendance-page-content {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-4);
+}
+
+.attendance-page-picker {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.attendance-page-picker label {
+  font-weight: 700;
+}
+
+.attendance-page-select {
+  min-height: var(--tap-target);
+  max-width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--color-black) 20%, transparent);
+}
+
+.attendance-page-count {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2) var(--space-4);
+  margin: 0 0 var(--space-2);
+}
+
+.attendance-page-breakdown {
+  font-size: var(--text-small);
+}
