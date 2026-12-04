@@ -23,7 +23,7 @@ export default function WeekDaysButtons({ day = 0, setDay, week = 0, setWeek, we
         backgroundColor: "transparent",
         color: "var(--color-text-light)",
         fontSize: "var(--text-h3)",
-        padding: "8px 14px",
+        padding: "8px 10px",
         borderRadius: "var(--radius)",
         cursor: "pointer",
         transition: "background-color 0.2s ease, color 0.2s ease",
@@ -54,13 +54,13 @@ export default function WeekDaysButtons({ day = 0, setDay, week = 0, setWeek, we
 
     return (
         <div style={{
-            width: "85%",
+            width: "850px",
             height: "fit-content",
             display: "flex",
             flexDirection: "column",
             alignItems: "center",
             gap: "14px",
-            padding: "16px 30px 24px",
+            padding: "16px 20px 24px",
             backgroundColor: "#A3B18A",
             boxShadow: "0 6px 6px rgba(0, 0, 0, 0.25)",
             color: "var(--color-text-light)",
