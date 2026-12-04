@@ -1,10 +1,10 @@
-import { PT_Sans } from "next/font/google";
+import { Crimson_Pro } from "next/font/google";
 import "./globals.css";
 
-const ptSans = PT_Sans({
+const crimsonPro = Crimson_Pro({
   subsets: ["latin"],
-  weight: ["400", "700"],
-  variable: "--font-pt-sans",
+  style: ["normal", "italic"],
+  variable: "--font-crimson-pro",
 });
 
 export const metadata = {
@@ -14,7 +14,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={ptSans.variable}>
+    <html lang="en" className={crimsonPro.variable}>
       <body>{children}</body>
     </html>
   );
