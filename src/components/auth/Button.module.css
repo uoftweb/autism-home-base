@@ -1,0 +1,51 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--tap-target);
+  padding: var(--space-3) var(--space-6);
+  font-size: var(--text-h3);
+  font-weight: 400;
+  border: 0;
+  border-radius: var(--radius);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--color-text) 25%, transparent);
+  cursor: pointer;
+}
+
+.button-primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.button-primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-primary) 85%, var(--color-text));
+}
+
+.button-secondary {
+  background: color-mix(in srgb, var(--color-primary) 40%, var(--color-surface));
+  color: var(--color-text);
+}
+
+.button-secondary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-primary) 55%, var(--color-surface));
+}
+
+.button-danger {
+  background: var(--color-error);
+  color: var(--color-surface);
+}
+
+.button-danger:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-error) 85%, var(--color-text));
+}
+
+.button:disabled {
+  opacity: 0.5;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.button-full-width {
+  width: 100%;
+}
