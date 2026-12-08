@@ -17,3 +17,6 @@ export const NAV_LINKS = [
 ];
 
 export const WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"];
+
+// Placeholder from Figma until AHB supplies its real support address.
+export const SUPPORT_EMAIL = "support@gmail.com";
