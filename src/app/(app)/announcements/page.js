@@ -1,20 +1,10 @@
 'use client';
 
-import { useRouter } from "next/navigation";
 import AnnouncementCard from "@/components/announcements/AnnouncementCard";
+import BackButton from "@/components/announcements/BackButton";
+import "@/components/announcements/announcements.css";
 
 import { announcements } from "@/mock-data/announcements";
-
-// UI Components
-function BackButton() {
-  const router = useRouter();
-
-  return (
-    <button type="button" onClick={() => router.back()}>
-      {'< back'}
-    </button>
-  );
-}
 
 // Helper functions
 function getAnnouncements() {
@@ -37,10 +27,15 @@ function getAnnouncements() {
 
 export default function AnnouncementsPage() {
   return (
-    <>
-      <BackButton />
-      <h1>Announcements</h1>
-      {getAnnouncements()}
-    </>
+    <div className="announcements-page">
+      <div className="announcements-heading">
+        <BackButton />
+        <h1 className="announcements-title">Announcements</h1>
+      </div>
+
+      <div className="announcements-list">
+        {getAnnouncements()}
+      </div>
+    </div>
   );
 }

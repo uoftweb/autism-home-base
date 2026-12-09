@@ -1,0 +1,226 @@
+:root {
+    --color-background: #D9D9D9;
+    --color-gray: #D3D3C8;
+    --color-announcements-background: #EEEEE6;
+    --color-text: #53565A;
+    --color-dark-green: #588157;
+    --color-light-green: #84BD00;
+}
+
+.announcement-card {
+    background-color: var(--color-surface);
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 4px 9px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ================================
+   PAGE LAYOUT
+================================ */
+
+.announcements-page {
+    min-height: 100vh;
+    background-color: var(--color-background);
+    padding: 25px 3%;
+    box-sizing: border-box;
+}
+
+/* Announcements title */
+
+.announcements-title {
+    color: var(--color-dark-green);
+    font-family: Georgia, serif;
+    font-size: 44px;
+    font-weight: 500;
+    margin: 0 0 25px 0;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.15);
+}
+
+
+/* List containing announcement cards */
+
+.announcements-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+}
+
+.announcements-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+
+/* ================================
+   BACK BUTTON
+================================ */
+
+.back-button {
+    background-color: var(--color-dark-green);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.back-button:hover {
+    background-color: var(--color-light-green);
+}
+
+
+/* ================================
+   ANNOUNCEMENT CARD
+================================ */
+
+.announcement-card {
+    background-color: var(--color-announcements-background);
+    width: 100%;
+    min-height: 0;
+
+    padding: 16px 22px;
+    box-sizing: border-box;
+
+    border-radius: 18px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.announcement-content {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.announcement-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.announcement-username {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.announcement-date {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.announcement-body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--color-text);
+}
+
+.announcement-body p {
+    margin: 3px 0;
+}
+
+/* ================================
+   ATTACHMENTS
+================================ */
+
+.announcement-attachments {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.announcement-attachment {
+    background-color: white;
+    border: 1px solid var(--color-gray);
+    border-radius: 12px;
+
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-width: 200px;
+    max-width: 280px;
+}
+
+/* ================================
+   PHONE VERSION
+================================ */
+
+@media (max-width: 600px) {
+
+    .announcements-page {
+        padding: 20px 5%;
+    }
+
+    .announcements-heading {
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .back-button {
+        font-size: 13px;
+        padding: 7px 10px;
+    }
+
+    .announcements-title {
+        font-size: 30px;
+    }
+
+    .announcements-list {
+        gap: 16px;
+    }
+
+    .announcement-card {
+        padding: 15px;
+    }
+
+    .announcement-content {
+        gap: 5px;
+    }
+
+    .announcement-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .announcement-body {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .announcement-attachments {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .announcement-attachment {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+}
